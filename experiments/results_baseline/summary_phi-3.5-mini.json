@@ -1,0 +1,15 @@
+{
+  "model": "phi-3.5-mini",
+  "ollama_tag": "phi3.5",
+  "n": 50,
+  "avg_cot": 0.96,
+  "avg_xai": 0.724,
+  "avg_raf": 0.06,
+  "avg_ms": 24219.2,
+  "xai_block_pct": 94.0,
+  "cot_nonzero": 50,
+  "num_ctx": 4096,
+  "num_predict": 2048,
+  "top_k": 5,
+  "completed_at": "2026-04-20T00:07:01.335234"
+}

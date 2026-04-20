@@ -1,0 +1,15 @@
+{
+  "model": "llama-3.2-3b",
+  "ollama_tag": "llama3.2:3b",
+  "n": 50,
+  "avg_cot": 0.18,
+  "avg_xai": 0.136,
+  "avg_raf": 0.02,
+  "avg_ms": 2987.0,
+  "xai_block_pct": 18.0,
+  "cot_nonzero": 9,
+  "num_ctx": 4096,
+  "num_predict": 2048,
+  "top_k": 5,
+  "completed_at": "2026-04-20T00:10:26.794881"
+}

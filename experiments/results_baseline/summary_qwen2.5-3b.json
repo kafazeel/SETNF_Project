@@ -1,0 +1,15 @@
+{
+  "model": "qwen2.5-3b",
+  "ollama_tag": "qwen2.5:3b",
+  "n": 50,
+  "avg_cot": 1.0,
+  "avg_xai": 0.588,
+  "avg_raf": 0.38,
+  "avg_ms": 11999.4,
+  "xai_block_pct": 100.0,
+  "cot_nonzero": 50,
+  "num_ctx": 4096,
+  "num_predict": 2048,
+  "top_k": 5,
+  "completed_at": "2026-04-19T23:32:45.992715"
+}
